@@ -1,0 +1,35 @@
+[
+  {
+    "fold": "Jan-Jul -> Aug 2025",
+    "train_rows": 33718,
+    "val_rows": 4759,
+    "mae": 81.78,
+    "rmse": 613.55,
+    "r2": 0.8269,
+    "inlier_mae": 32.37,
+    "inlier_rmse": 64.87,
+    "inlier_r2": 0.9976
+  },
+  {
+    "fold": "Jan-Aug -> Sep 2025",
+    "train_rows": 38477,
+    "val_rows": 4670,
+    "mae": 88.93,
+    "rmse": 612.98,
+    "r2": 0.8381,
+    "inlier_mae": 43.24,
+    "inlier_rmse": 193.04,
+    "inlier_r2": 0.9811
+  },
+  {
+    "fold": "Jan-Sep -> Oct 2025",
+    "train_rows": 43147,
+    "val_rows": 4853,
+    "mae": 94.38,
+    "rmse": 646.5,
+    "r2": 0.8211,
+    "inlier_mae": 34.75,
+    "inlier_rmse": 85.96,
+    "inlier_r2": 0.9961
+  }
+]
